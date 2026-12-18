@@ -1,0 +1,149 @@
+{
+  "total_raw_fetched": 10899,
+  "total_unique_docs": 10441,
+  "total_cross_query_duplicates": 458,
+  "runtime_seconds": 442.47,
+  "warnings": [],
+  "per_query": [
+    {
+      "qid": "Q1",
+      "short_name": "CoT",
+      "fetched_count": 548,
+      "unique_contribution_count": 548,
+      "status": "OK"
+    },
+    {
+      "qid": "Q2",
+      "short_name": "DPO vs PPO",
+      "fetched_count": 550,
+      "unique_contribution_count": 546,
+      "status": "OK"
+    },
+    {
+      "qid": "Q3",
+      "short_name": "LoRA",
+      "fetched_count": 548,
+      "unique_contribution_count": 548,
+      "status": "OK"
+    },
+    {
+      "qid": "Q4",
+      "short_name": "RAG",
+      "fetched_count": 549,
+      "unique_contribution_count": 543,
+      "status": "OK"
+    },
+    {
+      "qid": "Q5",
+      "short_name": "Attention Faithfulness",
+      "fetched_count": 550,
+      "unique_contribution_count": 546,
+      "status": "OK"
+    },
+    {
+      "qid": "Q6",
+      "short_name": "Scaling Laws",
+      "fetched_count": 550,
+      "unique_contribution_count": 543,
+      "status": "OK"
+    },
+    {
+      "qid": "Q7",
+      "short_name": "Synthetic Data",
+      "fetched_count": 550,
+      "unique_contribution_count": 536,
+      "status": "OK"
+    },
+    {
+      "qid": "Q8",
+      "short_name": "Cosine Similarity",
+      "fetched_count": 508,
+      "unique_contribution_count": 506,
+      "status": "OK"
+    },
+    {
+      "qid": "Q9",
+      "short_name": "RLHF Alignment Tax",
+      "fetched_count": 550,
+      "unique_contribution_count": 472,
+      "status": "OK"
+    },
+    {
+      "qid": "Q10",
+      "short_name": "MoE",
+      "fetched_count": 550,
+      "unique_contribution_count": 539,
+      "status": "OK"
+    },
+    {
+      "qid": "Q11",
+      "short_name": "Long-Context LLMs",
+      "fetched_count": 550,
+      "unique_contribution_count": 534,
+      "status": "OK"
+    },
+    {
+      "qid": "Q12",
+      "short_name": "LLM-as-a-Judge",
+      "fetched_count": 548,
+      "unique_contribution_count": 518,
+      "status": "OK"
+    },
+    {
+      "qid": "Q13",
+      "short_name": "Post-Training Quantization",
+      "fetched_count": 548,
+      "unique_contribution_count": 518,
+      "status": "OK"
+    },
+    {
+      "qid": "Q14",
+      "short_name": "In-Context Learning",
+      "fetched_count": 546,
+      "unique_contribution_count": 515,
+      "status": "OK"
+    },
+    {
+      "qid": "Q15",
+      "short_name": "Test-Time Compute Scaling",
+      "fetched_count": 547,
+      "unique_contribution_count": 501,
+      "status": "OK"
+    },
+    {
+      "qid": "Q16",
+      "short_name": "Speculative Decoding",
+      "fetched_count": 548,
+      "unique_contribution_count": 532,
+      "status": "OK"
+    },
+    {
+      "qid": "Q17",
+      "short_name": "Intrinsic Self-Correction",
+      "fetched_count": 548,
+      "unique_contribution_count": 504,
+      "status": "OK"
+    },
+    {
+      "qid": "Q18",
+      "short_name": "LLM Machine Unlearning",
+      "fetched_count": 549,
+      "unique_contribution_count": 532,
+      "status": "OK"
+    },
+    {
+      "qid": "Q19",
+      "short_name": "Multi-Agent Debate",
+      "fetched_count": 549,
+      "unique_contribution_count": 511,
+      "status": "OK"
+    },
+    {
+      "qid": "Q20",
+      "short_name": "Knowledge Distillation",
+      "fetched_count": 513,
+      "unique_contribution_count": 449,
+      "status": "OK"
+    }
+  ]
+}

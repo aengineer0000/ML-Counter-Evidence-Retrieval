@@ -1,0 +1,127 @@
+{
+  "corpus_size": 10441,
+  "index_runtime_seconds": 0.856,
+  "query_runtime_seconds": 0.785,
+  "overlap_by_query": [
+    {
+      "qid": "Q1",
+      "short_name": "CoT",
+      "top10_overlap": 4,
+      "top50_overlap": 30
+    },
+    {
+      "qid": "Q2",
+      "short_name": "DPO vs PPO",
+      "top10_overlap": 3,
+      "top50_overlap": 35
+    },
+    {
+      "qid": "Q3",
+      "short_name": "LoRA",
+      "top10_overlap": 4,
+      "top50_overlap": 35
+    },
+    {
+      "qid": "Q4",
+      "short_name": "RAG",
+      "top10_overlap": 6,
+      "top50_overlap": 33
+    },
+    {
+      "qid": "Q5",
+      "short_name": "Attention Faithfulness",
+      "top10_overlap": 7,
+      "top50_overlap": 39
+    },
+    {
+      "qid": "Q6",
+      "short_name": "Scaling Laws",
+      "top10_overlap": 6,
+      "top50_overlap": 34
+    },
+    {
+      "qid": "Q7",
+      "short_name": "Synthetic Data",
+      "top10_overlap": 6,
+      "top50_overlap": 30
+    },
+    {
+      "qid": "Q8",
+      "short_name": "Cosine Similarity",
+      "top10_overlap": 6,
+      "top50_overlap": 43
+    },
+    {
+      "qid": "Q9",
+      "short_name": "RLHF Alignment Tax",
+      "top10_overlap": 5,
+      "top50_overlap": 33
+    },
+    {
+      "qid": "Q10",
+      "short_name": "MoE",
+      "top10_overlap": 6,
+      "top50_overlap": 36
+    },
+    {
+      "qid": "Q11",
+      "short_name": "Long-Context LLMs",
+      "top10_overlap": 7,
+      "top50_overlap": 33
+    },
+    {
+      "qid": "Q12",
+      "short_name": "LLM-as-a-Judge",
+      "top10_overlap": 7,
+      "top50_overlap": 33
+    },
+    {
+      "qid": "Q13",
+      "short_name": "Post-Training Quantization",
+      "top10_overlap": 4,
+      "top50_overlap": 32
+    },
+    {
+      "qid": "Q14",
+      "short_name": "In-Context Learning",
+      "top10_overlap": 4,
+      "top50_overlap": 34
+    },
+    {
+      "qid": "Q15",
+      "short_name": "Test-Time Compute Scaling",
+      "top10_overlap": 5,
+      "top50_overlap": 32
+    },
+    {
+      "qid": "Q16",
+      "short_name": "Speculative Decoding",
+      "top10_overlap": 5,
+      "top50_overlap": 29
+    },
+    {
+      "qid": "Q17",
+      "short_name": "Intrinsic Self-Correction",
+      "top10_overlap": 5,
+      "top50_overlap": 27
+    },
+    {
+      "qid": "Q18",
+      "short_name": "LLM Machine Unlearning",
+      "top10_overlap": 3,
+      "top50_overlap": 34
+    },
+    {
+      "qid": "Q19",
+      "short_name": "Multi-Agent Debate",
+      "top10_overlap": 3,
+      "top50_overlap": 29
+    },
+    {
+      "qid": "Q20",
+      "short_name": "Knowledge Distillation",
+      "top10_overlap": 5,
+      "top50_overlap": 36
+    }
+  ]
+}
